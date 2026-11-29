@@ -1,5 +1,7 @@
 # Live MiLB Scores: Stream Deck Plugin
 
+> **Live MiLB Scores has moved to Live MLB Scores 2.0.** This plugin is in maintenance mode (fixes only). Install [Live MLB Scores](https://github.com/ThatSportsGamer/live-mlb-scores-for-stream-deck) for every level of play, from MLB to Triple-A, Double-A, High-A, Single-A, the Rookie leagues, the Arizona Fall League, the winter leagues, and the Australian Baseball League, plus the Scoreboard action. Your keys don't carry over, so add them again in 2.0.
+
 ![Live MiLB Scores in action](assets/LiveMiLBScoresThumbnail.png)
 
 A Stream Deck plugin that shows live Minor League Baseball scores directly on your keys. Each key tracks one team and updates automatically every 30 seconds. Covers Triple-A through Single-A, the Arizona Fall League, and the winter leagues in Mexico, Venezuela, the Dominican Republic, Puerto Rico, and Australia, plus the Caribbean Series.
